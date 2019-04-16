@@ -6,6 +6,7 @@ The textures folder will be empty for this example.
 
 To render the scene you have to render it with pbrt.
 Please follow their documentation on how to compile it and how to run it.
-(pbrt.exe on windows, or ./pbrt on linux, then point to your .pbrt file)
+See this repository for more information about pbrt: [https://github.com/mmp/pbrt-v3](https://github.com/mmp/pbrt-v3)
+(start pbrt.exe on windows, or ./pbrt on linux, then point to your .pbrt file through command line)
  
 [[https://github.com/stig-atle/io_scene_pbrt/blob/master/samplescene/samplescene.png|alt=octocat]]
