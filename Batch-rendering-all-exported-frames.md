@@ -1,6 +1,7 @@
 Windows:
 
 Create a .bat file in the location where you exported containing the following:
+
 `FOR %%I in (.\*.pbrt) DO C:\path\to\pbrt.exe %%I`
 
 This will then render out each file for you.
